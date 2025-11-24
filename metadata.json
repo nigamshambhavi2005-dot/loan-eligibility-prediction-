@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI  Loan Predictor",
+  "description": "An intelligent loan eligibility prediction system powered by Gemini 2.5 Flash. It analyzes financial profiles to predict loan approval odds, calculates risk scores, and provides actionable financial advice.",
+  "requestFramePermissions": []
+}
